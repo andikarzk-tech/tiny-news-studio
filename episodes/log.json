@@ -1,3 +1,15 @@
 [
-  {"ep": 1, "location": "human stomach", "trigger": "eating chili", "core_fact": "capsaicin triggers TRPV1 heat receptors; milk fat dissolves it, water doesn't", "format": "live report", "cliffhanger": "incoming coffee", "status": "rendered"}
+ {
+  "ep": 1,
+  "location": "human stomach",
+  "trigger": "eating chili",
+  "core_fact": "capsaicin triggers TRPV1 heat receptors; milk fat dissolves it, water doesn't",
+  "format": "live report",
+  "cliffhanger": "incoming coffee",
+  "status": "drafted_awaiting_approval",
+  "publish_at": "2026-12-20T07:00:00+07:00",
+  "title": "I'm LIVE Inside Your Stomach After You Ate a Chili",
+  "source": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+  "vidiq_post_id": "952090e6-23cd-4acc-86da-df536a174021"
+ }
 ]
