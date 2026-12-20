@@ -12,5 +12,77 @@
   "source": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
   "vidiq_post_id": "952090e6-23cd-4acc-86da-df536a174021",
   "youtube_url": "https://www.youtube.com/watch?v=tuJHqRRlAWI"
+ },
+ {
+  "ep": 2,
+  "location": "coffee flood",
+  "trigger": "drinking coffee",
+  "core_fact": "caffeine blocks adenosine receptors; adenosine is a sleep-promoting chemical that builds up while awake",
+  "format": "interview",
+  "cliffhanger": "the fridge",
+  "title": "I Interviewed a Caffeine Molecule Inside Your Stomach #shorts",
+  "source": "https://www.sleepfoundation.org/nutrition/caffeine-and-sleep",
+  "publish_at": "2026-12-21T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 3,
+  "location": "inside the fridge",
+  "trigger": "burped out into the fridge",
+  "core_fact": "keep the fridge at 40°F (4°C) or below; cold slows bacteria growth, but Listeria can still grow at fridge temperatures",
+  "format": "weather forecast",
+  "cliffhanger": "inside an egg",
+  "title": "Weather Report From INSIDE Your Fridge #shorts",
+  "source": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
+  "publish_at": "2026-12-22T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 4,
+  "location": "inside an egg",
+  "trigger": "egg cracking in the fridge egg tray",
+  "core_fact": "a chicken eggshell has about 7,000 pores; the air cell forms at the large end as the egg cools and contents contract",
+  "format": "viewer-question",
+  "cliffhanger": "the microwave",
+  "title": "I'm LIVE Inside an Egg. It Has 7,000 Holes #shorts",
+  "source": "https://abe.psu.edu/programs/4-h/get-involved/teachers/embryology/teacher-resources/supporting-subject-matter/the-egg/the-parts-of-the-egg",
+  "publish_at": "2026-12-23T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 5,
+  "location": "inside a microwave",
+  "trigger": "leftovers being reheated",
+  "core_fact": "microwaves make water molecules in food vibrate, producing heat; microwaved food does not become radioactive",
+  "format": "live report",
+  "cliffhanger": "a phone screen",
+  "title": "I'm LIVE Inside Your Microwave. Here's What It Does #shorts",
+  "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+  "publish_at": "2026-12-24T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 6,
+  "location": "a phone touchscreen",
+  "trigger": "someone grabs their phone",
+  "core_fact": "capacitive touchscreens work because humans are good conductors: a fingertip forms a capacitive contact the screen can locate",
+  "format": "interview",
+  "cliffhanger": "a honey jar",
+  "title": "Your Phone Screen Explains How It Feels Your Finger #shorts",
+  "source": "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work",
+  "publish_at": "2026-12-25T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 7,
+  "location": "inside a honey jar",
+  "trigger": "opening a honey recipe",
+  "core_fact": "honey resists spoilage: very low moisture, acidic (pH ~3-4.5), bee enzyme makes hydrogen peroxide; edible honey found in ancient Egyptian tombs",
+  "format": "weather forecast",
+  "cliffhanger": "a cup of tea",
+  "title": "Honey Forecast: Almost 0% Chance of Spoiling #shorts",
+  "source": "https://www.smithsonianmag.com/science-nature/the-science-behind-honey-s-eternal-shelf-life-1218690/",
+  "publish_at": "2026-12-26T07:00:00+07:00",
+  "status": "rendered"
  }
 ]

@@ -1,0 +1,6 @@
+__pycache__/
+episodes/*/line*.wav
+episodes/*/voice.wav
+episodes/*/music.wav
+episodes/*/still_*.png
+episodes/*/sheet.png
