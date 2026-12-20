@@ -84,5 +84,17 @@
   "source": "https://www.smithsonianmag.com/science-nature/the-science-behind-honey-s-eternal-shelf-life-1218690/",
   "publish_at": "2026-12-26T07:00:00+07:00",
   "status": "rendered"
+ },
+ {
+  "ep": 8,
+  "location": "a cup of tea",
+  "trigger": "honey spoon dunked into tea",
+  "core_fact": "all tea (white, green, oolong, black) comes from one plant, Camellia sinensis; the difference is the degree of oxidation during processing (heat stops the enzyme)",
+  "format": "viewer-question",
+  "cliffhanger": "a sugar cube",
+  "title": "Green Tea vs Black Tea: Same Plant?! I'm LIVE in Your Cup #shorts",
+  "source": "https://www.sciencelearn.org.nz/resources/1661-the-science-of-tea",
+  "publish_at": "2026-12-27T07:00:00+07:00",
+  "status": "rendered"
  }
 ]
