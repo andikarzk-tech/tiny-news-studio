@@ -71,10 +71,11 @@
   "title": "I'm LIVE Inside Your Microwave. Here's What It Does #shorts",
   "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
   "publish_at": "2026-12-26T07:00:00+07:00",
-  "status": "uploading (vidIQ retrying after YouTube rateLimitExceeded)",
+  "status": "scheduled",
   "vidiq_post_id": "07ab5718-5ce4-487e-aaa0-954c9c165f59",
   "vidiq_revision": "6f751f0e",
-  "vidiq_upload_id": "9a12fec0-55c3-41b5-ad04-4416b990790f"
+  "vidiq_upload_id": "9a12fec0-55c3-41b5-ad04-4416b990790f",
+  "youtube_url": "https://www.youtube.com/watch?v=ntTKCpcA31g"
  },
  {
   "ep": 6,
