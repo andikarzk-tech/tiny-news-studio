@@ -23,7 +23,7 @@
   "title": "I Interviewed a Caffeine Molecule Inside Your Stomach #shorts",
   "source": "https://www.sleepfoundation.org/nutrition/caffeine-and-sleep",
   "publish_at": "2026-12-23T07:00:00+07:00",
-  "status": "scheduled",
+  "status": "public",
   "vidiq_post_id": "53e9e0dc-4e22-4910-b982-05b88312a1fe",
   "vidiq_revision": "e77da717",
   "vidiq_upload_id": "0d370831-5f1e-4dc5-a9a3-e6ac2781e4ff",
@@ -71,9 +71,9 @@
   "title": "I'm LIVE Inside Your Microwave. Here's What It Does #shorts",
   "source": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
   "publish_at": "2026-12-26T07:00:00+07:00",
-  "status": "approved, waiting for vidIQ daily upload quota",
+  "status": "uploading (vidIQ retrying after YouTube rateLimitExceeded)",
   "vidiq_post_id": "07ab5718-5ce4-487e-aaa0-954c9c165f59",
-  "vidiq_revision": "beab5355",
+  "vidiq_revision": "6f751f0e",
   "vidiq_upload_id": "9a12fec0-55c3-41b5-ad04-4416b990790f"
  },
  {
@@ -86,10 +86,11 @@
   "title": "Your Phone Screen Explains How It Feels Your Finger #shorts",
   "source": "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work",
   "publish_at": "2026-12-27T07:00:00+07:00",
-  "status": "approved, waiting for vidIQ daily upload quota",
+  "status": "scheduled",
   "vidiq_post_id": "50115dd4-9bbe-4a5b-bd1b-622a0f24a239",
-  "vidiq_revision": "12a1d44a",
-  "vidiq_upload_id": "548fe5b8-bb8c-4c66-8245-d87655b16bcf"
+  "vidiq_revision": "4d32c154",
+  "vidiq_upload_id": "548fe5b8-bb8c-4c66-8245-d87655b16bcf",
+  "youtube_url": "https://www.youtube.com/watch?v=377JBjEwM3s"
  },
  {
   "ep": 7,
@@ -101,10 +102,11 @@
   "title": "Honey Forecast: Almost 0% Chance of Spoiling #shorts",
   "source": "https://www.smithsonianmag.com/science-nature/the-science-behind-honey-s-eternal-shelf-life-1218690/",
   "publish_at": "2026-12-28T07:00:00+07:00",
-  "status": "approved, waiting for vidIQ daily upload quota",
+  "status": "scheduled",
   "vidiq_post_id": "1a76a71e-ac8f-4936-9393-0000a837b7b5",
-  "vidiq_revision": "4e734eee",
-  "vidiq_upload_id": "10e1ec5c-3969-4ac0-8e07-5247e8641aba"
+  "vidiq_revision": "75ab92d6",
+  "vidiq_upload_id": "10e1ec5c-3969-4ac0-8e07-5247e8641aba",
+  "youtube_url": "https://www.youtube.com/watch?v=EyjsjClAnXw"
  },
  {
   "ep": 8,
