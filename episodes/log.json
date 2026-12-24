@@ -39,7 +39,7 @@
   "title": "Weather Report From INSIDE Your Fridge #shorts",
   "source": "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety",
   "publish_at": "2026-12-24T07:00:00+07:00",
-  "status": "scheduled",
+  "status": "public",
   "vidiq_post_id": "3138dc05-9880-436e-87ea-8f0c10ed91bc",
   "vidiq_revision": "c441a903",
   "vidiq_upload_id": "b782c9ea-d48f-42eb-84aa-9e1c98a7748c",
@@ -119,9 +119,9 @@
   "title": "Green Tea vs Black Tea: Same Plant?! I'm LIVE in Your Cup #shorts",
   "source": "https://www.sciencelearn.org.nz/resources/1661-the-science-of-tea",
   "publish_at": "2026-12-29T07:00:00+07:00",
-  "status": "approved, waiting for vidIQ daily upload quota",
+  "status": "uploading (vidIQ retrying after YouTube rateLimitExceeded)",
   "vidiq_post_id": "5c84ac98-11d4-4f5b-81cd-119384d181fd",
-  "vidiq_revision": "cd65ff52",
+  "vidiq_revision": "73186a32",
   "vidiq_upload_id": "bbc614ea-82da-4306-811c-c47a8435eac3"
  }
 ]
