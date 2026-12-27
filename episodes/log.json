@@ -124,5 +124,89 @@
   "vidiq_revision": "73186a32",
   "vidiq_upload_id": "bbc614ea-82da-4306-811c-c47a8435eac3",
   "youtube_url": "https://www.youtube.com/watch?v=2wIhIK-AOTU"
+ },
+ {
+  "ep": 9,
+  "location": "inside a sugar cube",
+  "trigger": "sugar cube dropped into tea",
+  "core_fact": "sucrose (table sugar) is a disaccharide: one glucose unit joined to one fructose unit",
+  "format": "live report",
+  "cliffhanger": "a tooth",
+  "title": "I'm LIVE Inside a Sugar Cube Melting in Your Tea #shorts",
+  "source": "https://www.chem.ucla.edu/~harding/IGOC/S/sucrose.html",
+  "publish_at": "2026-12-30T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 10,
+  "location": "on a molar tooth",
+  "trigger": "washed toward a tooth by a sip of tea",
+  "core_fact": "enamel is the hardest substance in the human body; mouth bacteria feed on sugar and release acids that break down enamel; lost enamel doesn't grow back",
+  "format": "interview",
+  "cliffhanger": "a toothbrush",
+  "title": "I Interviewed Your Tooth. It's Stronger Than Bone #shorts",
+  "source": "https://my.clevelandclinic.org/health/body/24798-tooth-enamel",
+  "publish_at": "2026-12-31T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 11,
+  "location": "on a toothbrush",
+  "trigger": "toothbrush arrives in the mouth",
+  "core_fact": "ADA: replace your toothbrush every 3-4 months, or sooner if the bristles are frayed",
+  "format": "weather forecast",
+  "cliffhanger": "a soap bubble",
+  "title": "Weather Report From Your Toothbrush: Heavy Foam #shorts",
+  "source": "https://www.mouthhealthy.org/all-topics-a-z/toothbrushes",
+  "publish_at": "2027-01-01T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 12,
+  "location": "inside a soap bubble",
+  "trigger": "someone washing their hands",
+  "core_fact": "surface tension shrinks a bubble's skin to the smallest surface area for the air inside, which is a sphere",
+  "format": "viewer-question",
+  "cliffhanger": "a snowflake",
+  "title": "Why Are Bubbles Always Round? I'm LIVE Inside One #shorts",
+  "source": "https://annex.exploratorium.edu/ronh/bubbles/shape_of_bubbles.html",
+  "publish_at": "2027-01-02T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 13,
+  "location": "on a snowflake",
+  "trigger": "bubble drifts out of the window into the cold",
+  "core_fact": "snowflakes form when water vapor condenses on a particle; ice has a six-sided crystal structure, so snowflakes have six sides",
+  "format": "live report",
+  "cliffhanger": "a dog's nose",
+  "title": "Why Every Snowflake Has 6 Arms. LIVE From a Snowflake #shorts",
+  "source": "https://scijinks.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+  "publish_at": "2027-01-03T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 14,
+  "location": "on a dog's nose",
+  "trigger": "snowflake lands on a dog's nose",
+  "core_fact": "dogs have up to 300 million olfactory receptors vs about 6 million in humans; their smell-analyzing brain area is proportionally 40x larger",
+  "format": "interview",
+  "cliffhanger": "a sneeze cloud",
+  "title": "A Dog's Nose Told Me Its Secret: 300 Million Sensors #shorts",
+  "source": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell",
+  "publish_at": "2027-01-04T07:00:00+07:00",
+  "status": "rendered"
+ },
+ {
+  "ep": 15,
+  "location": "inside a sneeze cloud",
+  "trigger": "the dog sneezes",
+  "core_fact": "a sneeze is a gas cloud carrying droplets; it keeps small droplets aloft so they travel 5 to 200 times farther than previously estimated; some reach ceiling vents",
+  "format": "weather forecast",
+  "cliffhanger": "a tissue",
+  "title": "Sneeze Cloud Forecast: Tiny Droplets Go WAY Farther #shorts",
+  "source": "https://news.mit.edu/2014/coughs-and-sneezes-float-farther-you-think",
+  "publish_at": "2027-01-05T07:00:00+07:00",
+  "status": "rendered"
  }
 ]
