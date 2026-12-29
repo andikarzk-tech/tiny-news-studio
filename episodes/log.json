@@ -135,10 +135,11 @@
   "title": "I'm LIVE Inside a Sugar Cube Melting in Your Tea #shorts",
   "source": "https://www.chem.ucla.edu/~harding/IGOC/S/sucrose.html",
   "publish_at": "2026-12-30T07:00:00+07:00",
-  "status": "draft",
+  "status": "scheduled",
   "vidiq_post_id": "3d64da34-8392-4ce7-ba57-aebee99076d3",
-  "vidiq_revision": "93d8d406",
-  "vidiq_upload_id": "2fba0094-b799-43b2-bd59-1f6f58e963d1"
+  "vidiq_revision": "8a7cd81f",
+  "vidiq_upload_id": "2fba0094-b799-43b2-bd59-1f6f58e963d1",
+  "youtube_url": "https://www.youtube.com/watch?v=yDfTbysUZvE"
  },
  {
   "ep": 10,
@@ -150,10 +151,11 @@
   "title": "I Interviewed Your Tooth. It's Stronger Than Bone #shorts",
   "source": "https://my.clevelandclinic.org/health/body/24798-tooth-enamel",
   "publish_at": "2026-12-31T07:00:00+07:00",
-  "status": "draft",
+  "status": "scheduled",
   "vidiq_post_id": "b662a6b8-816c-433c-8d99-c562823e817b",
-  "vidiq_revision": "252d8f5b",
-  "vidiq_upload_id": "fa7e121d-cb8b-41ab-b29f-59bd56fa2dfc"
+  "vidiq_revision": "fd016959",
+  "vidiq_upload_id": "fa7e121d-cb8b-41ab-b29f-59bd56fa2dfc",
+  "youtube_url": "https://www.youtube.com/watch?v=9blBSAAnFy8"
  },
  {
   "ep": 11,
@@ -165,10 +167,11 @@
   "title": "Weather Report From Your Toothbrush: Heavy Foam #shorts",
   "source": "https://www.mouthhealthy.org/all-topics-a-z/toothbrushes",
   "publish_at": "2027-01-01T07:00:00+07:00",
-  "status": "draft",
+  "status": "scheduled",
   "vidiq_post_id": "171af533-6aed-4f48-ab01-c3728097737e",
-  "vidiq_revision": "0866fe46",
-  "vidiq_upload_id": "f86dd099-5ab1-4f03-b01b-755d5342d0d8"
+  "vidiq_revision": "7062480e",
+  "vidiq_upload_id": "f86dd099-5ab1-4f03-b01b-755d5342d0d8",
+  "youtube_url": "https://www.youtube.com/watch?v=qZJFgln8byo"
  },
  {
   "ep": 12,
@@ -180,7 +183,7 @@
   "title": "Why Are Bubbles Always Round? I'm LIVE Inside One #shorts",
   "source": "https://annex.exploratorium.edu/ronh/bubbles/shape_of_bubbles.html",
   "publish_at": "2027-01-02T07:00:00+07:00",
-  "status": "draft",
+  "status": "approved",
   "vidiq_post_id": "62175089-cb4d-4b68-9970-f36ddbc04905",
   "vidiq_revision": "4e3fc956",
   "vidiq_upload_id": "d1ecaa54-cd8b-41c1-b8b3-8bb549997c60"
@@ -195,7 +198,7 @@
   "title": "Why Every Snowflake Has 6 Arms. LIVE From a Snowflake #shorts",
   "source": "https://scijinks.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
   "publish_at": "2027-01-03T07:00:00+07:00",
-  "status": "draft",
+  "status": "approved",
   "vidiq_post_id": "dc7e4f66-e911-42ea-8324-459cd2032062",
   "vidiq_revision": "0985f6de",
   "vidiq_upload_id": "d00b18ad-1707-47fd-a422-0846e463188d"
@@ -210,7 +213,7 @@
   "title": "A Dog's Nose Told Me Its Secret: 300 Million Sensors #shorts",
   "source": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell",
   "publish_at": "2027-01-04T07:00:00+07:00",
-  "status": "draft",
+  "status": "approved",
   "vidiq_post_id": "316243ad-0ac2-470c-85d2-60cafedd1c76",
   "vidiq_revision": "cd8e615d",
   "vidiq_upload_id": "fd162d04-065a-46ee-a01d-9b1aeb119aa1"
@@ -225,7 +228,7 @@
   "title": "Sneeze Cloud Forecast: Tiny Droplets Go WAY Farther #shorts",
   "source": "https://news.mit.edu/2014/coughs-and-sneezes-float-farther-you-think",
   "publish_at": "2027-01-05T07:00:00+07:00",
-  "status": "draft",
+  "status": "approved",
   "vidiq_post_id": "928ecc71-282a-4f22-9bf8-0e7622988c6c",
   "vidiq_revision": "0d4519eb",
   "vidiq_upload_id": "119e8b7f-1fff-4840-9e6b-c6daff45cff9"
