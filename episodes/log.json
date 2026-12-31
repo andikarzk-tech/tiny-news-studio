@@ -237,10 +237,11 @@
   "title": "Sneeze Cloud Forecast: Tiny Droplets Go WAY Farther #shorts",
   "source": "https://news.mit.edu/2014/coughs-and-sneezes-float-farther-you-think",
   "publish_at": "2027-01-05T07:00:00+07:00",
-  "status": "approved (instagram scheduled, youtube pending daily limit 31 Dec)",
+  "status": "scheduled",
   "vidiq_post_id": "928ecc71-282a-4f22-9bf8-0e7622988c6c",
-  "vidiq_revision": "3fe9b296-528f648a",
+  "vidiq_revision": "cd99af88",
   "vidiq_upload_id": "119e8b7f-1fff-4840-9e6b-c6daff45cff9",
-  "instagram_status": "scheduled"
+  "instagram_status": "scheduled",
+  "youtube_url": "https://www.youtube.com/watch?v=pwviMVpjCEA"
  }
 ]
